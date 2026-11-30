@@ -1,0 +1,31 @@
+h2{
+    color: blueviolet;
+}
+
+span{
+    color: purple;
+}
+
+#loginBtn{
+    font-size: 15px;
+    height: 30px;
+    width:60px;
+    color: white;
+    margin: 5px;
+    padding: 5;
+    border-color: white;
+    border-radius: 5px;
+    background-color: rgb(197, 159, 233);
+}
+
+#resetBtn{
+    font-size: 15px;
+    height: 30px;
+    width:60px;
+    color: white;
+    margin: 5px;
+    padding: 5;
+    border-color: white;
+    border-radius: 5px;
+    background-color: rgb(81, 110, 206);
+}

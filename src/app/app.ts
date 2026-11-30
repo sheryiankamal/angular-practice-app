@@ -7,6 +7,15 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css',
   templateUrl: './app.html',
 })
+
 export class App {
-  protected readonly title = signal('my-first-app');
+  count = signal(0);
+  
+  increment() {
+    this.count.update(c => c + 1);
+  }
+
+  reset(){
+    this.count.set(0);
+  }
 }
