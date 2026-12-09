@@ -18,4 +18,8 @@ export class App {
   reset(){
     this.count.set(0);
   }
+
+  Add(a: number, b: number){
+    return a+b;
+  }
 }

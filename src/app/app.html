@@ -1,3 +1,4 @@
 <h2 class="text-success">Increase {{count()}}</h2>
 <button id="loginBtn" (click)="increment()">Click</button>
 <button id="resetBtn" [hidden]="count() === 0" (click)="reset()">Click</button>
+<h3>Value = <span>{{Add(count(),count()-1+1)}}</span></h3>
